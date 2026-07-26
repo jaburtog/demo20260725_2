@@ -45,4 +45,17 @@
             </plugin>
         </plugins>
     </build>
+
+         <distributionManagement>
+    <repository>
+        <id>github</id>
+        <name>GitHub Packages</name>
+        <url>https://maven.pkg.github.com/jaburtog/demo20260725_2</url>
+    </repository>
+    <snapshotRepository>
+        <id>github</id>
+        <name>GitHub Packages</name>
+        <url>https://maven.pkg.github.com/jaburtog/demo20260725_2</url>
+    </snapshotRepository>
+</distributionManagement>
 </project>
