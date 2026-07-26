@@ -1,6 +1,6 @@
 # demo20260725_2
 
-Aplicación web con **Java 25** y **Jakarta EE 11** para ejecutarse en **Open Liberty** usando **Maven**.
+Aplicación web con **Java 17** y **Jakarta EE 11** para ejecutarse en **Open Liberty** usando **Maven**.
 
 ## Build
 
