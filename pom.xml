@@ -10,7 +10,7 @@
 
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <maven.compiler.release>25</maven.compiler.release>
+        <maven.compiler.release>17</maven.compiler.release>
         <jakartaee.version>11.0.0</jakartaee.version>
         <liberty.maven.version>3.11.4</liberty.maven.version>
     </properties>
